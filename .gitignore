@@ -1,5 +1,8 @@
 # Generated index — rebuild with: python3 scripts/build_index.py
 index/
+# Local card-art cache (game art from BazaarHub CDN, for chat delivery only).
+# Not pushed to the public repo; builds.json keeps the CDN URLs.
+cards/
 # Local screenshot crops (from user photos, not part of the public guide)
 *-crop.jpg
 board-crop.jpg

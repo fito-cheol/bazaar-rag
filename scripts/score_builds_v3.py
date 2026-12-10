@@ -32,10 +32,11 @@ BASE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE / "scripts"))
 from score_builds_v2 import score_v2, load_builds
 
-def score_v3(comp, hero, owned, day, prestige, gold, income):
-    r = score_v2(comp, hero, owned, day, prestige)
+def score_v3(comp, hero, owned, day, prestige, gold, income, stash=()):
+    r = score_v2(comp, hero, owned, day, prestige, stash)
     owned_l = {o.strip().lower() for o in owned}
-    missing = [c for c in comp["core"] if c["name"].lower() not in owned_l]
+    stash_l = {o.strip().lower() for o in (stash or []) if o}
+    missing = [c for c in comp["core"] if c["name"].lower() not in (owned_l | stash_l)]
     # space: board Large items that must be sold to fit missing Large core
     board_large = [o for o in owned if o in ("Boosted Saucer", "Cruise Ship", "Weather Machine", "Stellar Swallowtail")]
     missing_large = [c["name"] for c in missing if c.get("size") == "Large"]
@@ -70,12 +71,16 @@ def main():
     ap.add_argument("--gold", type=int, default=None)
     ap.add_argument("--income", type=int, default=None)
     ap.add_argument("--board", default="")
+    ap.add_argument("--stash", default="")
     ap.add_argument("--board-file")
     args = ap.parse_args()
     owned, hero, day, prestige, gold, income = [], args.hero, args.day, args.prestige, args.gold, args.income
+    stash = [x.strip() for x in args.stash.split(",") if x.strip()]
     if args.board_file:
         data = json.loads(Path(args.board_file).read_text())
         owned = [i["name"] for i in data.get("board", [])]
+        raw_stash = data.get("stash") or []
+        stash = [i["name"] if isinstance(i, dict) else i for i in raw_stash]
         hero = data.get("hero", hero)
         day = data.get("day", day)
         gold = data.get("gold", gold)
@@ -89,9 +94,9 @@ def main():
         owned = [x.strip() for x in args.board.split(",") if x.strip()]
     builds = load_builds()
     ranked = sorted(
-        (score_v3(c, hero, owned, day, prestige, gold, income) for c in builds["comps"] if c["hero"] == hero),
+        (score_v3(c, hero, owned, day, prestige, gold, income, stash) for c in builds["comps"] if c["hero"] == hero),
         key=lambda r: (r["score"], r["shrunk_avg"], r["runs"]), reverse=True)
-    print(f"Hero: {hero} | Day {day} | Prestige {prestige} | Gold {gold} (+{income}) | Owned: {', '.join(owned) or '(none)'} | v3\n")
+    print(f"Hero: {hero} | Day {day} | Prestige {prestige} | Gold {gold} (+{income}) | Owned: {', '.join(owned) or '(none)'} | Stash: {', '.join(stash) or '(not shown)'} | v3\n")
     for i, r in enumerate(ranked, 1):
         print(f"{i}. {r['name']} — {r['score']}  (v2 {r['v2_score']}, shrunk {r['shrunk_avg']}, 10-win {r['ten_win_rate']*100:.0f}%, {r['runs']} runs)")
         print(f"   space {r['space']:+.1f} (missing Large {r['missing_large'] or 'none'}, size unknown {r['unknown_size'] or 'none'}) | economy {r['economy']:+.1f} (known cost {r['known_cost']}g vs available {r['available_gold']}g, price unknown {r['unknown_cost'] or 'none'}) | merchant +{r['merchant']} | enchant +{r['enchant']}")

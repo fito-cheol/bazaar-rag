@@ -45,8 +45,15 @@ ADJACENCY = [
 def load_builds():
     return json.loads((BASE / "data" / "builds.json").read_text())
 
-def score_v2(comp, hero, owned, day, prestige):
+def score_v2(comp, hero, owned, day, prestige, stash=()):
+    # owned = items on the board. stash = items in the Stash (owned, but not
+    # on the board yet). Stash items count for "missing" (you do not need to
+    # buy them) and for economy, but their owned bonus is half: they still
+    # need a board slot to be used. Board JSON may carry "stash": [...] or
+    # null (not shown in the photo) — null means unknown, not empty.
     owned_l = {o.strip().lower() for o in owned}
+    stash_l = {o.strip().lower() for o in (stash or []) if o}
+    all_owned_l = owned_l | stash_l
     runs = comp.get("runs", 0)
     base = HERO_BASELINE.get(hero, 5.0)
     shrunk = (runs * comp["avg_wins"] + 10 * base) / (runs + 10)
@@ -64,16 +71,19 @@ def score_v2(comp, hero, owned, day, prestige):
         timing = -0.5
     else:
         timing = 0.0
-    # owned (weighted: named carry = first core item)
-    owned_core = [c for c in comp["core"] if c["name"].lower() in owned_l]
-    owned_w = sum(0.6 if c is comp["core"][0] else 0.4 for c in owned_core)
+    # owned (weighted: named carry = first core item; stash counts half)
+    owned_core = [c for c in comp["core"] if c["name"].lower() in all_owned_l]
+    owned_w = sum(
+        (0.6 if c is comp["core"][0] else 0.4) if c["name"].lower() in owned_l
+        else (0.3 if c is comp["core"][0] else 0.2)
+        for c in owned_core)
     # adjacency
     adj = 0.0
     for pair, bonus in ADJACENCY:
         if all(p.lower() in owned_l for p in pair):
             adj += bonus
-    # missing
-    missing = [c["name"] for c in comp["core"] if c["name"].lower() not in owned_l]
+    # missing (board or stash both count as owned)
+    missing = [c["name"] for c in comp["core"] if c["name"].lower() not in all_owned_l]
     missing_pen = 0.15 * max(0, len(missing) - 1)
     # off-hero (tier-aware; tier unknown -> 1.2)
     def off_pen(item):
@@ -98,12 +108,16 @@ def main():
     ap.add_argument("--day", type=int, default=5)
     ap.add_argument("--prestige", type=int, default=None)
     ap.add_argument("--board", default="")
+    ap.add_argument("--stash", default="")
     ap.add_argument("--board-file")
     args = ap.parse_args()
     owned, hero, day, prestige = [], args.hero, args.day, args.prestige
+    stash = [x.strip() for x in args.stash.split(",") if x.strip()]
     if args.board_file:
         data = json.loads(Path(args.board_file).read_text())
         owned = [i["name"] for i in data.get("board", [])]
+        raw_stash = data.get("stash") or []
+        stash = [i["name"] if isinstance(i, dict) else i for i in raw_stash]
         hero = data.get("hero", hero)
         day = data.get("day", day)
         if prestige is None and isinstance(data.get("prestige"), str):
@@ -114,8 +128,8 @@ def main():
     else:
         owned = [x.strip() for x in args.board.split(",") if x.strip()]
     builds = load_builds()
-    ranked = sorted((score_v2(c, hero, owned, day, prestige) for c in builds["comps"] if c["hero"] == hero), key=lambda r: r["score"], reverse=True)
-    print(f"Hero: {hero} | Day {day} | Prestige {prestige} | Owned: {', '.join(owned) or '(none)'} | v2, baseline {HERO_BASELINE.get(hero)}\n")
+    ranked = sorted((score_v2(c, hero, owned, day, prestige, stash) for c in builds["comps"] if c["hero"] == hero), key=lambda r: r["score"], reverse=True)
+    print(f"Hero: {hero} | Day {day} | Prestige {prestige} | Owned: {', '.join(owned) or '(none)'} | Stash: {', '.join(stash) or '(not shown)'} | v2, baseline {HERO_BASELINE.get(hero)}\n")
     for i, r in enumerate(ranked, 1):
         print(f"{i}. {r['name']} — {r['score']}  (shrunk {r['shrunk_avg']} from raw {r['avg_wins']}, 10-win {r['ten_win_rate']*100:.0f}%, {r['runs']} runs)")
         print(f"   timing {r['timing']:+.1f} | owned {r['owned'] or 'none'} (+{r['owned_w']}) | adjacency +{r['adjacency']} | missing {r['missing']} (-{r['missing_pen']}) | off-hero -{r['off_hero_pen']} | urgency {r['urgency']:+.1f}")

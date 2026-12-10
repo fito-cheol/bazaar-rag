@@ -9,6 +9,17 @@ Output a board JSON, same shape as `runs/2026-12-10-stelle-day5-board.json`:
 - board left to right: slot, name, confidence (high/medium/low), cooldown / damage / shield as read
 - UNKNOWN if the art is not legible — do not guess a name. Mark confidence low and ask for a tap close-up next time.
 
+## Stash — yes, show it
+- The Stash matters as much as the board: income items pay from the Stash,
+  a carry sitting in the Stash is a pivot trigger, and a Stash item does not
+  need to be bought. Show it in the same screenshot if it fits, or send a
+  second screenshot of the open Stash.
+- Board JSON carries `"stash": [...]` (names, same shape as board items) or
+  `null` when the Stash was not shown — null means unknown, not empty.
+- Scoring (v3): a Stash item counts as owned for "missing" and economy
+  (no need to buy it), but its owned bonus is half the board bonus
+  (carry +0.3, other +0.2) because it still needs a board slot to be used.
+
 ## Step 2 — Script only: score builds deterministically
 
 Current scorer is v3 (v1 kept for reference, v2 is the base of v3):
@@ -35,8 +46,8 @@ Score = avg_wins + popularity_bonus + owned_bonus - off_hero_penalty
 
 Shopping list is delivered as card art, not just names, so the user can recognise the item in the shop.
 - Image source: BazaarHub CDN URLs in `data/builds.json` (verified from BazaarHub comp pages).
-- Known gap 2026-12-10: in the chat widget checker, Cruise Ship / Inertial Dampener / Fire Hose images failed to download (HTTP 200 on direct fetch, but widget checker reported unavailable), while Weather Machine / Flare Gun / Stellar Swallowtail loaded. Until that is fixed, deliver those three as links to their BazaarHub / BazaarDB pages, where the art shows. Do not ship a widget with blank cards.
-- Next fix: cache card art locally (via browser download, not exec curl) into `cards/` and serve from there.
+- Local cache: `cards/` holds all 10 card images (512×512 WebP, downloaded 2026-12-10 via the browser, verified with `file`). `builds.json` records each item's `local_img` path. The cache is local-only (see `.gitignore`) — game art is not redistributed in the public repo.
+- Known gap 2026-12-10: in the chat widget checker, Cruise Ship / Inertial Dampener / Fire Hose images failed to download (HTTP 200 on direct fetch, but widget checker reported unavailable), while Weather Machine / Flare Gun / Stellar Swallowtail loaded. With the local cache, deliver those three from `cards/` instead of the CDN. Do not ship a widget with blank cards.
 
 ## Update cadence
 

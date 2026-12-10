@@ -9,14 +9,17 @@
           "name": "Cruise Ship",
           "origin": "Stelle",
           "size": "Large",
-          "buy_low": null
+          "buy_low": 12,
+          "tier": "Silver",
+          "local_img": "cards/cruise-ship.webp"
         },
         {
           "img": "https://cdn.bazaarhub.gg/cards/512/7cc6a3ea-6820-43f5-80ae-135dc3e8624b.webp?v=1788626904",
           "name": "Inertial Dampener",
           "origin": "Stelle",
           "size": "Small",
-          "buy_low": 4
+          "buy_low": 4,
+          "local_img": "cards/inertial-dampener.webp"
         },
         {
           "img": "https://cdn.bazaarhub.gg/cards/512/bf90b501-0d87-49ae-a82a-5941db70179c.webp?v=1788627148",
@@ -24,7 +27,8 @@
           "origin": "Stelle",
           "size": "Large",
           "buy_low": 12,
-          "tier": "Silver"
+          "tier": "Silver",
+          "local_img": "cards/weather-machine.webp"
         }
       ],
       "flex": [
@@ -32,15 +36,19 @@
           "img": "https://cdn.bazaarhub.gg/cards/512/1894ef72-327a-4b36-b336-1a58d2366492.webp?v=1788626631",
           "name": "Flare Gun",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Small",
+          "buy_low": 4,
+          "tier": "Silver",
+          "local_img": "cards/flare-gun.webp"
         },
         {
           "img": "https://cdn.bazaarhub.gg/cards/512/ebbde8ce-5694-4d93-b54a-c2914dd01a9b.webp?v=1788627148",
           "name": "Fire Hose",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Medium",
+          "buy_low": 8,
+          "tier": "Silver",
+          "local_img": "cards/fire-hose.webp"
         }
       ],
       "grade": "S",
@@ -61,8 +69,10 @@
           "img": "https://cdn.bazaarhub.gg/cards/512/334ee28f-cec4-431a-aaef-19bdcba5cbcc.webp?v=1788626904",
           "name": "Steam Washer",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Medium",
+          "buy_low": 4,
+          "tier": "Bronze",
+          "local_img": "cards/steam-washer.webp"
         }
       ],
       "flex": [
@@ -70,8 +80,10 @@
           "img": "https://cdn.bazaarhub.gg/cards/512/1894ef72-327a-4b36-b336-1a58d2366492.webp?v=1788626631",
           "name": "Flare Gun",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Small",
+          "buy_low": 4,
+          "tier": "Silver",
+          "local_img": "cards/flare-gun.webp"
         }
       ],
       "grade": "C",
@@ -93,7 +105,9 @@
           "name": "Stellar Swallowtail",
           "origin": "Stelle",
           "size": "Large",
-          "buy_low": null
+          "buy_low": 24,
+          "tier": "Gold",
+          "local_img": "cards/stellar-swallowtail.webp"
         },
         {
           "img": null,
@@ -125,8 +139,9 @@
           "img": null,
           "name": "Spotlight",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Medium",
+          "buy_low": 16,
+          "tier": "Gold"
         }
       ],
       "grade": "C",
@@ -147,8 +162,10 @@
           "img": "https://cdn.bazaarhub.gg/cards/512/c984adcc-6a42-4b0b-a964-fd64fd2fdaa7.webp?v=1788626904",
           "name": "Aerial Turret",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Medium",
+          "buy_low": 4,
+          "tier": "Bronze",
+          "local_img": "cards/aerial-turret.webp"
         }
       ],
       "flex": [],
@@ -172,7 +189,8 @@
           "origin": "Stelle",
           "size": "Medium",
           "buy_low": 8,
-          "tier": "Silver"
+          "tier": "Silver",
+          "local_img": "cards/ramming-balloon.webp"
         }
       ],
       "flex": [],
@@ -195,7 +213,8 @@
           "name": "Boosted Saucer",
           "origin": "Stelle",
           "size": "Large",
-          "buy_low": 12
+          "buy_low": 12,
+          "local_img": "cards/boosted-saucer.webp"
         }
       ],
       "flex": [],
