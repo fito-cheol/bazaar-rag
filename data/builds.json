@@ -1,0 +1,224 @@
+{
+  "comps": [
+    {
+      "avg_wins": 8.03,
+      "best_enchant": "Restorative on Cruise Ship (Heal = Shield, 8.33 avg wins, 12 runs)",
+      "core": [
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/3132efea-ee79-4b99-b380-d0df3bf1df88.webp?v=1788626904",
+          "name": "Cruise Ship",
+          "origin": "Stelle",
+          "size": "Large",
+          "buy_low": null
+        },
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/7cc6a3ea-6820-43f5-80ae-135dc3e8624b.webp?v=1788626904",
+          "name": "Inertial Dampener",
+          "origin": "Stelle",
+          "size": "Small",
+          "buy_low": 4
+        },
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/bf90b501-0d87-49ae-a82a-5941db70179c.webp?v=1788627148",
+          "name": "Weather Machine",
+          "origin": "Stelle",
+          "size": "Large",
+          "buy_low": null
+        }
+      ],
+      "flex": [
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/1894ef72-327a-4b36-b336-1a58d2366492.webp?v=1788626631",
+          "name": "Flare Gun",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        },
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/ebbde8ce-5694-4d93-b54a-c2914dd01a9b.webp?v=1788627148",
+          "name": "Fire Hose",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        }
+      ],
+      "grade": "S",
+      "hero": "Stelle",
+      "name": "Cruise Ship",
+      "online_by_day": 6,
+      "runs": 35,
+      "ten_win_rate": 0.457,
+      "merchant_fit": 0.3,
+      "merchant_note": "Cobweb Slow pool: all 3 core items (Cruise Ship, Inertial Dampener, Weather Machine)",
+      "enchant_runs": 12
+    },
+    {
+      "avg_wins": 6.52,
+      "best_enchant": null,
+      "core": [
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/334ee28f-cec4-431a-aaef-19bdcba5cbcc.webp?v=1788626904",
+          "name": "Steam Washer",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        }
+      ],
+      "flex": [
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/1894ef72-327a-4b36-b336-1a58d2366492.webp?v=1788626631",
+          "name": "Flare Gun",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        }
+      ],
+      "grade": "C",
+      "hero": "Stelle",
+      "name": "Steam Washer",
+      "online_by_day": null,
+      "runs": 31,
+      "ten_win_rate": 0.36,
+      "merchant_fit": 0.0,
+      "merchant_note": null,
+      "enchant_runs": null
+    },
+    {
+      "avg_wins": 6.13,
+      "best_enchant": null,
+      "core": [
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/2b5843d7-5907-4d80-bbd4-32625c588f17.webp?v=1788626904",
+          "name": "Stellar Swallowtail",
+          "origin": "Stelle",
+          "size": "Large",
+          "buy_low": null
+        },
+        {
+          "img": null,
+          "name": "Gatling Gun",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        },
+        {
+          "img": null,
+          "name": "Hangar",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        }
+      ],
+      "flex": [
+        {
+          "img": null,
+          "name": "Goggles",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        },
+        {
+          "img": null,
+          "name": "Spotlight",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        }
+      ],
+      "grade": "C",
+      "hero": "Stelle",
+      "name": "Stellar Swallowtail",
+      "online_by_day": 8,
+      "runs": 46,
+      "ten_win_rate": 0.283,
+      "merchant_fit": 0.1,
+      "merchant_note": "16 merchants sell Stellar Swallowtail (BazaarHub)",
+      "enchant_runs": null
+    },
+    {
+      "avg_wins": 6.23,
+      "best_enchant": null,
+      "core": [
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/c984adcc-6a42-4b0b-a964-fd64fd2fdaa7.webp?v=1788626904",
+          "name": "Aerial Turret",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        }
+      ],
+      "flex": [],
+      "grade": "C",
+      "hero": "Stelle",
+      "name": "Aerial Turret",
+      "online_by_day": null,
+      "runs": 22,
+      "ten_win_rate": 0.27,
+      "merchant_fit": 0.0,
+      "merchant_note": null,
+      "enchant_runs": null
+    },
+    {
+      "avg_wins": 5.81,
+      "best_enchant": null,
+      "core": [
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/971373e2-a513-4c66-b4b3-c03c86de70ce.webp?v=1788626904",
+          "name": "Ramming Balloon",
+          "origin": "Stelle",
+          "size": null,
+          "buy_low": null
+        }
+      ],
+      "flex": [],
+      "grade": "C",
+      "hero": "Stelle",
+      "name": "Ramming Balloon",
+      "online_by_day": null,
+      "runs": 26,
+      "ten_win_rate": 0.23,
+      "merchant_fit": 0.0,
+      "merchant_note": null,
+      "enchant_runs": null
+    },
+    {
+      "avg_wins": 4.63,
+      "best_enchant": null,
+      "core": [
+        {
+          "img": "https://cdn.bazaarhub.gg/cards/512/0f96e2e4-2bd8-4fcf-aaaf-e4e0ee5cb627.webp?v=1788626631",
+          "name": "Boosted Saucer",
+          "origin": "Stelle",
+          "size": "Large",
+          "buy_low": 12
+        }
+      ],
+      "flex": [],
+      "grade": "C",
+      "hero": "Stelle",
+      "name": "Boosted Saucer",
+      "online_by_day": null,
+      "runs": 30,
+      "ten_win_rate": 0.17,
+      "merchant_fit": 0.0,
+      "merchant_note": null,
+      "enchant_runs": null
+    }
+  ],
+  "patch": "Season 20 / Patch 20.3 (2026-12-01)",
+  "scoring": {
+    "formula": "score = avg_wins + popularity_bonus + owned_bonus - off_hero_penalty",
+    "note": "avg_wins and 10-win rate are from BazaarHub tracked runs. Do not invent shop-odds %. Use runs + origin as the feasibility proxy.",
+    "off_hero_penalty": "-1.2 per core item whose origin hero != your hero (and not Common), -0.6 per flex off-hero item. Off-hero items only appear via Partner Portal / specific merchants / events, so they are much harder to find. This is why popularity matters: a build with many off-hero pieces looks strong on paper but rarely completes.",
+    "owned_bonus": "+0.4 per core item already on board. You do not need to find it.",
+    "popularity_bonus": "+0.5 if runs>=30, +0.3 if runs>=20, else 0. More runs = more trustworthy, and popular builds are popular partly because their items are actually findable."
+  },
+  "source": "BazaarHub comps https://bazaarhub.gg/meta/comps?hero=stelle , crawled 2026-12-10. Beta, small samples.",
+  "scoring_v3": {
+    "formula": "v3 = v2 + space_fit + economy_fit + merchant_fit + enchant_fit",
+    "space_fit": "-0.2 per missing Large core item when the board already holds a Large item that must be sold to fit it (e.g. Boosted Saucer). Size unknown = 0, flagged as unknown, never assumed.",
+    "economy_fit": "-0.3 if sum of KNOWN lowest-tier buy prices of missing core items > gold + income*(online_day-day). Unknown prices are excluded and listed, never invented.",
+    "merchant_fit": "Cruise Ship +0.3 (all 3 core in Cobweb Slow pool), Stellar Swallowtail +0.1 (16 known merchants), else 0.",
+    "enchant_fit": "+0.2 if best enchant is known with >=10 runs (Cruise Ship Restorative, 12 runs, 8.33 avg wins), else 0."
+  }
+}

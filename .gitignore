@@ -1,0 +1,9 @@
+# Generated index — rebuild with: python3 scripts/build_index.py
+index/
+# Local screenshot crops (from user photos, not part of the public guide)
+*-crop.jpg
+board-crop.jpg
+hero-crop.jpg
+top-crop.jpg
+__pycache__/
+*.pyc

@@ -1,0 +1,55 @@
+{
+  "board": [
+    {
+      "confidence": "low",
+      "name": "UNKNOWN shield 160",
+      "note": "red-bundle art, Shield 160, CD 4s",
+      "slot": 1
+    },
+    {
+      "confidence": "high",
+      "name": "Firecrackers",
+      "slot": 2
+    },
+    {
+      "confidence": "low",
+      "name": "UNKNOWN burn ball 13",
+      "note": "flaming ball, 13, CD 2s",
+      "slot": 3
+    },
+    {
+      "confidence": "medium",
+      "name": "Wrench",
+      "slot": 4
+    },
+    {
+      "confidence": "medium",
+      "name": "Ornithopter",
+      "slot": 5
+    },
+    {
+      "confidence": "medium",
+      "name": "Flycycle",
+      "slot": 6
+    },
+    {
+      "confidence": "low",
+      "name": "UNKNOWN twin rockets",
+      "slot": 7
+    },
+    {
+      "confidence": "medium",
+      "name": "Boosted Saucer",
+      "note": "Damage 200, CD 6s in photo vs 9s in DB — verify",
+      "slot": 8
+    }
+  ],
+  "day": 5,
+  "gold": 7,
+  "health": 1015,
+  "hero": "Stelle",
+  "level": 5,
+  "photo": "workspace/user/files/1000016193_1_8i0m.jpg",
+  "prestige": "14/20",
+  "income": 5
+}
