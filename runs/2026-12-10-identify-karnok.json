@@ -1,0 +1,101 @@
+{
+  "library_size": 10,
+  "match_at": 0.5,
+  "weak_at": 0.4,
+  "shot": "/tmp/karnok-row.jpg",
+  "results": [
+    {
+      "slot": 1,
+      "verdict": "UNKNOWN",
+      "name": null,
+      "top": [
+        {
+          "name": "Boosted Saucer",
+          "score": 0.206,
+          "phash_score": 0.465,
+          "origin": "Stelle",
+          "size": "Large",
+          "tier": null
+        },
+        {
+          "name": "Cruise Ship",
+          "score": 0.204,
+          "phash_score": 0.482,
+          "origin": "Stelle",
+          "size": "Large",
+          "tier": "Silver"
+        },
+        {
+          "name": "Fire Hose",
+          "score": 0.118,
+          "phash_score": 0.461,
+          "origin": "Stelle",
+          "size": "Medium",
+          "tier": "Silver"
+        }
+      ]
+    },
+    {
+      "slot": 2,
+      "verdict": "UNKNOWN",
+      "name": null,
+      "top": [
+        {
+          "name": "Boosted Saucer",
+          "score": 0.392,
+          "phash_score": 0.457,
+          "origin": "Stelle",
+          "size": "Large",
+          "tier": null
+        },
+        {
+          "name": "Cruise Ship",
+          "score": 0.178,
+          "phash_score": 0.404,
+          "origin": "Stelle",
+          "size": "Large",
+          "tier": "Silver"
+        },
+        {
+          "name": "Inertial Dampener",
+          "score": 0.135,
+          "phash_score": 0.485,
+          "origin": "Stelle",
+          "size": "Small",
+          "tier": null
+        }
+      ]
+    },
+    {
+      "slot": 3,
+      "verdict": "UNKNOWN",
+      "name": null,
+      "top": [
+        {
+          "name": "Inertial Dampener",
+          "score": 0.29,
+          "phash_score": 0.595,
+          "origin": "Stelle",
+          "size": "Small",
+          "tier": null
+        },
+        {
+          "name": "Boosted Saucer",
+          "score": 0.233,
+          "phash_score": 0.49,
+          "origin": "Stelle",
+          "size": "Large",
+          "tier": null
+        },
+        {
+          "name": "Cruise Ship",
+          "score": 0.174,
+          "phash_score": 0.492,
+          "origin": "Stelle",
+          "size": "Large",
+          "tier": "Silver"
+        }
+      ]
+    }
+  ]
+}

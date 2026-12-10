@@ -2,6 +2,31 @@
 
 User rule (2026-12-10): LLM should only parse the screenshot into item info and deliver the result. It should NOT re-decide the build from scratch every time with free-form reasoning.
 
+## Step 0 — Script only: identify items by image (no LLM)
+
+`scripts/identify_items.py` — 보드 카드의 아트를 `cards/` 참조 아트와 NCC로
+매칭한다. LLM은 아트 판독을 하지 않는다. LLM이 하는 일은 숫자 읽기
+(영웅, Day, 체력, 골드, 수입)와 결과 전달뿐이다.
+
+```bash
+python3 scripts/identify_items.py --board-row <보드줄-크롭.jpg>  # 슬롯 자동 검출
+python3 scripts/identify_items.py --shot <스크린샷.jpg> --crop 0.40,0.28,0.47,0.50 --slot 1
+```
+
+- 보드줄 크롭은 카드가 화면을 가득 채우게 타이트하게 자른다. 여백(빈 파란
+  판)이 들어가면 슬롯 검출이 틀어진다.
+- 판정: MATCH ≥ 0.50, WEAK 0.40–0.50(탭 클로즈업으로 확인), UNKNOWN < 0.40.
+  실측 2026-12-10: 스텔레 Day 5 보드에서 Boosted Saucer 0.727 MATCH,
+  라이브러리 밖 7장 중 최고 0.455 WEAK 1장, 나머지 UNKNOWN. 카르녹 Day 1
+  보드 3장 전부 UNKNOWN(참조 아트 없음).
+- 참조 아트가 없는 아이템은 UNKNOWN이다. 이름을 추측해서 채우지 말고,
+  탭 클로즈업 한 장으로 등록한다:
+  `python3 scripts/identify_items.py --enroll "이름" --image <클로즈업.jpg> --origin <영웅> --size <크기> --tier <티어> --buy <가격>`
+  등록된 카드는 다음 사진부터 이미지 인식만으로 분별된다. `cards/`는
+  로컬 전용(gitignore)이라 공개 저장소에는 안 올라간다.
+- 상점 진열대는 3D 물건이라 카드 아트와 매칭이 안 된다. 물건을 탭해서
+  뜬 카드를 찍어 식별/등록한다.
+
 ## Step 1 — LLM only: parse the photo
 
 Output a board JSON, same shape as `runs/2026-12-10-stelle-day5-board.json`:
