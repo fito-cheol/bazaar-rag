@@ -18,6 +18,9 @@ That is the baseline. The app only has to make step 1 one tap.
 - Cheapest, works today. Limitation: still 2–3 taps, and the game pauses
   while switching apps.
 
+## Decision (2026-12-10): overlay, not chat
+- User chose **game overlay** as the answer surface. Phase 2 is the target.
+
 ## Phase 2 — floating button companion app (the real target)
 - A small Android app with a floating overlay button / Quick Settings tile.
 - Tap → captures the current screen via MediaProjection (user grants it

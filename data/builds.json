@@ -23,7 +23,8 @@
           "name": "Weather Machine",
           "origin": "Stelle",
           "size": "Large",
-          "buy_low": null
+          "buy_low": 12,
+          "tier": "Silver"
         }
       ],
       "flex": [
@@ -98,15 +99,17 @@
           "img": null,
           "name": "Gatling Gun",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Medium",
+          "buy_low": 8,
+          "tier": "Silver"
         },
         {
           "img": null,
           "name": "Hangar",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Large",
+          "buy_low": 12,
+          "tier": "Silver"
         }
       ],
       "flex": [
@@ -114,8 +117,9 @@
           "img": null,
           "name": "Goggles",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Small",
+          "buy_low": 2,
+          "tier": "Bronze"
         },
         {
           "img": null,
@@ -166,8 +170,9 @@
           "img": "https://cdn.bazaarhub.gg/cards/512/971373e2-a513-4c66-b4b3-c03c86de70ce.webp?v=1788626904",
           "name": "Ramming Balloon",
           "origin": "Stelle",
-          "size": null,
-          "buy_low": null
+          "size": "Medium",
+          "buy_low": 8,
+          "tier": "Silver"
         }
       ],
       "flex": [],
