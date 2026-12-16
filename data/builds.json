@@ -1,248 +1,1606 @@
 {
-  "comps": [
+ "comps": [
+  {
+   "avg_wins": 8.03,
+   "best_enchant": "Restorative on Cruise Ship (Heal = Shield, 8.33 avg wins, 12 runs)",
+   "core": [
     {
-      "avg_wins": 8.03,
-      "best_enchant": "Restorative on Cruise Ship (Heal = Shield, 8.33 avg wins, 12 runs)",
-      "core": [
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/3132efea-ee79-4b99-b380-d0df3bf1df88.webp?v=1788626904",
-          "name": "Cruise Ship",
-          "origin": "Stelle",
-          "size": "Large",
-          "buy_low": 12,
-          "tier": "Silver",
-          "local_img": "cards/cruise-ship.webp"
-        },
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/7cc6a3ea-6820-43f5-80ae-135dc3e8624b.webp?v=1788626904",
-          "name": "Inertial Dampener",
-          "origin": "Stelle",
-          "size": "Small",
-          "buy_low": 4,
-          "local_img": "cards/inertial-dampener.webp"
-        },
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/bf90b501-0d87-49ae-a82a-5941db70179c.webp?v=1788627148",
-          "name": "Weather Machine",
-          "origin": "Stelle",
-          "size": "Large",
-          "buy_low": 12,
-          "tier": "Silver",
-          "local_img": "cards/weather-machine.webp"
-        }
-      ],
-      "flex": [
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/1894ef72-327a-4b36-b336-1a58d2366492.webp?v=1788626631",
-          "name": "Flare Gun",
-          "origin": "Stelle",
-          "size": "Small",
-          "buy_low": 4,
-          "tier": "Silver",
-          "local_img": "cards/flare-gun.webp"
-        },
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/ebbde8ce-5694-4d93-b54a-c2914dd01a9b.webp?v=1788627148",
-          "name": "Fire Hose",
-          "origin": "Stelle",
-          "size": "Medium",
-          "buy_low": 8,
-          "tier": "Silver",
-          "local_img": "cards/fire-hose.webp"
-        }
-      ],
-      "grade": "S",
-      "hero": "Stelle",
-      "name": "Cruise Ship",
-      "online_by_day": 6,
-      "runs": 35,
-      "ten_win_rate": 0.457,
-      "merchant_fit": 0.3,
-      "merchant_note": "Cobweb Slow pool: all 3 core items (Cruise Ship, Inertial Dampener, Weather Machine)",
-      "enchant_runs": 12
+     "img": "https://cdn.bazaarhub.gg/cards/512/3132efea-ee79-4b99-b380-d0df3bf1df88.webp?v=1788626904",
+     "name": "Cruise Ship",
+     "origin": "Stelle",
+     "size": "Large",
+     "buy_low": 12,
+     "tier": "Silver",
+     "local_img": "cards/cruise-ship.webp"
     },
     {
-      "avg_wins": 6.52,
-      "best_enchant": null,
-      "core": [
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/334ee28f-cec4-431a-aaef-19bdcba5cbcc.webp?v=1788626904",
-          "name": "Steam Washer",
-          "origin": "Stelle",
-          "size": "Medium",
-          "buy_low": 4,
-          "tier": "Bronze",
-          "local_img": "cards/steam-washer.webp"
-        }
-      ],
-      "flex": [
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/1894ef72-327a-4b36-b336-1a58d2366492.webp?v=1788626631",
-          "name": "Flare Gun",
-          "origin": "Stelle",
-          "size": "Small",
-          "buy_low": 4,
-          "tier": "Silver",
-          "local_img": "cards/flare-gun.webp"
-        }
-      ],
-      "grade": "C",
-      "hero": "Stelle",
-      "name": "Steam Washer",
-      "online_by_day": null,
-      "runs": 31,
-      "ten_win_rate": 0.36,
-      "merchant_fit": 0.0,
-      "merchant_note": null,
-      "enchant_runs": null
+     "img": "https://cdn.bazaarhub.gg/cards/512/7cc6a3ea-6820-43f5-80ae-135dc3e8624b.webp?v=1788626904",
+     "name": "Inertial Dampener",
+     "origin": "Stelle",
+     "size": "Small",
+     "buy_low": 4,
+     "local_img": "cards/inertial-dampener.webp"
     },
     {
-      "avg_wins": 6.13,
-      "best_enchant": null,
-      "core": [
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/2b5843d7-5907-4d80-bbd4-32625c588f17.webp?v=1788626904",
-          "name": "Stellar Swallowtail",
-          "origin": "Stelle",
-          "size": "Large",
-          "buy_low": 24,
-          "tier": "Gold",
-          "local_img": "cards/stellar-swallowtail.webp"
-        },
-        {
-          "img": null,
-          "name": "Gatling Gun",
-          "origin": "Stelle",
-          "size": "Medium",
-          "buy_low": 8,
-          "tier": "Silver"
-        },
-        {
-          "img": null,
-          "name": "Hangar",
-          "origin": "Stelle",
-          "size": "Large",
-          "buy_low": 12,
-          "tier": "Silver"
-        }
-      ],
-      "flex": [
-        {
-          "img": null,
-          "name": "Goggles",
-          "origin": "Stelle",
-          "size": "Small",
-          "buy_low": 2,
-          "tier": "Bronze"
-        },
-        {
-          "img": null,
-          "name": "Spotlight",
-          "origin": "Stelle",
-          "size": "Medium",
-          "buy_low": 16,
-          "tier": "Gold"
-        }
-      ],
-      "grade": "C",
-      "hero": "Stelle",
-      "name": "Stellar Swallowtail",
-      "online_by_day": 8,
-      "runs": 46,
-      "ten_win_rate": 0.283,
-      "merchant_fit": 0.1,
-      "merchant_note": "16 merchants sell Stellar Swallowtail (BazaarHub)",
-      "enchant_runs": null
-    },
-    {
-      "avg_wins": 6.23,
-      "best_enchant": null,
-      "core": [
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/c984adcc-6a42-4b0b-a964-fd64fd2fdaa7.webp?v=1788626904",
-          "name": "Aerial Turret",
-          "origin": "Stelle",
-          "size": "Medium",
-          "buy_low": 4,
-          "tier": "Bronze",
-          "local_img": "cards/aerial-turret.webp"
-        }
-      ],
-      "flex": [],
-      "grade": "C",
-      "hero": "Stelle",
-      "name": "Aerial Turret",
-      "online_by_day": null,
-      "runs": 22,
-      "ten_win_rate": 0.27,
-      "merchant_fit": 0.0,
-      "merchant_note": null,
-      "enchant_runs": null
-    },
-    {
-      "avg_wins": 5.81,
-      "best_enchant": null,
-      "core": [
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/971373e2-a513-4c66-b4b3-c03c86de70ce.webp?v=1788626904",
-          "name": "Ramming Balloon",
-          "origin": "Stelle",
-          "size": "Medium",
-          "buy_low": 8,
-          "tier": "Silver",
-          "local_img": "cards/ramming-balloon.webp"
-        }
-      ],
-      "flex": [],
-      "grade": "C",
-      "hero": "Stelle",
-      "name": "Ramming Balloon",
-      "online_by_day": null,
-      "runs": 26,
-      "ten_win_rate": 0.23,
-      "merchant_fit": 0.0,
-      "merchant_note": null,
-      "enchant_runs": null
-    },
-    {
-      "avg_wins": 4.63,
-      "best_enchant": null,
-      "core": [
-        {
-          "img": "https://cdn.bazaarhub.gg/cards/512/0f96e2e4-2bd8-4fcf-aaaf-e4e0ee5cb627.webp?v=1788626631",
-          "name": "Boosted Saucer",
-          "origin": "Stelle",
-          "size": "Large",
-          "buy_low": 12,
-          "local_img": "cards/boosted-saucer.webp"
-        }
-      ],
-      "flex": [],
-      "grade": "C",
-      "hero": "Stelle",
-      "name": "Boosted Saucer",
-      "online_by_day": null,
-      "runs": 30,
-      "ten_win_rate": 0.17,
-      "merchant_fit": 0.0,
-      "merchant_note": null,
-      "enchant_runs": null
+     "img": "https://cdn.bazaarhub.gg/cards/512/bf90b501-0d87-49ae-a82a-5941db70179c.webp?v=1788627148",
+     "name": "Weather Machine",
+     "origin": "Stelle",
+     "size": "Large",
+     "buy_low": 12,
+     "tier": "Silver",
+     "local_img": "cards/weather-machine.webp"
     }
-  ],
-  "patch": "Season 20 / Patch 20.3 (2026-12-01)",
-  "scoring": {
-    "formula": "score = avg_wins + popularity_bonus + owned_bonus - off_hero_penalty",
-    "note": "avg_wins and 10-win rate are from BazaarHub tracked runs. Do not invent shop-odds %. Use runs + origin as the feasibility proxy.",
-    "off_hero_penalty": "-1.2 per core item whose origin hero != your hero (and not Common), -0.6 per flex off-hero item. Off-hero items only appear via Partner Portal / specific merchants / events, so they are much harder to find. This is why popularity matters: a build with many off-hero pieces looks strong on paper but rarely completes.",
-    "owned_bonus": "+0.4 per core item already on board. You do not need to find it.",
-    "popularity_bonus": "+0.5 if runs>=30, +0.3 if runs>=20, else 0. More runs = more trustworthy, and popular builds are popular partly because their items are actually findable."
+   ],
+   "flex": [
+    {
+     "img": "https://cdn.bazaarhub.gg/cards/512/1894ef72-327a-4b36-b336-1a58d2366492.webp?v=1788626631",
+     "name": "Flare Gun",
+     "origin": "Stelle",
+     "size": "Small",
+     "buy_low": 4,
+     "tier": "Silver",
+     "local_img": "cards/flare-gun.webp"
+    },
+    {
+     "img": "https://cdn.bazaarhub.gg/cards/512/ebbde8ce-5694-4d93-b54a-c2914dd01a9b.webp?v=1788627148",
+     "name": "Fire Hose",
+     "origin": "Stelle",
+     "size": "Medium",
+     "buy_low": 8,
+     "tier": "Silver",
+     "local_img": "cards/fire-hose.webp"
+    }
+   ],
+   "grade": "S",
+   "hero": "Stelle",
+   "name": "Cruise Ship",
+   "online_by_day": 6,
+   "runs": 35,
+   "ten_win_rate": 0.457,
+   "merchant_fit": 0.3,
+   "merchant_note": "Cobweb Slow pool: all 3 core items (Cruise Ship, Inertial Dampener, Weather Machine)",
+   "enchant_runs": 12
   },
-  "source": "BazaarHub comps https://bazaarhub.gg/meta/comps?hero=stelle , crawled 2026-12-10. Beta, small samples.",
-  "scoring_v3": {
-    "formula": "v3 = v2 + space_fit + economy_fit + merchant_fit + enchant_fit",
-    "space_fit": "-0.2 per missing Large core item when the board already holds a Large item that must be sold to fit it (e.g. Boosted Saucer). Size unknown = 0, flagged as unknown, never assumed.",
-    "economy_fit": "-0.3 if sum of KNOWN lowest-tier buy prices of missing core items > gold + income*(online_day-day). Unknown prices are excluded and listed, never invented.",
-    "merchant_fit": "Cruise Ship +0.3 (all 3 core in Cobweb Slow pool), Stellar Swallowtail +0.1 (16 known merchants), else 0.",
-    "enchant_fit": "+0.2 if best enchant is known with >=10 runs (Cruise Ship Restorative, 12 runs, 8.33 avg wins), else 0."
+  {
+   "avg_wins": 6.52,
+   "best_enchant": null,
+   "core": [
+    {
+     "img": "https://cdn.bazaarhub.gg/cards/512/334ee28f-cec4-431a-aaef-19bdcba5cbcc.webp?v=1788626904",
+     "name": "Steam Washer",
+     "origin": "Stelle",
+     "size": "Medium",
+     "buy_low": 4,
+     "tier": "Bronze",
+     "local_img": "cards/steam-washer.webp"
+    }
+   ],
+   "flex": [
+    {
+     "img": "https://cdn.bazaarhub.gg/cards/512/1894ef72-327a-4b36-b336-1a58d2366492.webp?v=1788626631",
+     "name": "Flare Gun",
+     "origin": "Stelle",
+     "size": "Small",
+     "buy_low": 4,
+     "tier": "Silver",
+     "local_img": "cards/flare-gun.webp"
+    }
+   ],
+   "grade": "C",
+   "hero": "Stelle",
+   "name": "Steam Washer",
+   "online_by_day": null,
+   "runs": 31,
+   "ten_win_rate": 0.36,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "enchant_runs": null
+  },
+  {
+   "avg_wins": 6.13,
+   "best_enchant": null,
+   "core": [
+    {
+     "img": "https://cdn.bazaarhub.gg/cards/512/2b5843d7-5907-4d80-bbd4-32625c588f17.webp?v=1788626904",
+     "name": "Stellar Swallowtail",
+     "origin": "Stelle",
+     "size": "Large",
+     "buy_low": 24,
+     "tier": "Gold",
+     "local_img": "cards/stellar-swallowtail.webp"
+    },
+    {
+     "img": null,
+     "name": "Gatling Gun",
+     "origin": "Stelle",
+     "size": "Medium",
+     "buy_low": 8,
+     "tier": "Silver"
+    },
+    {
+     "img": null,
+     "name": "Hangar",
+     "origin": "Stelle",
+     "size": "Large",
+     "buy_low": 12,
+     "tier": "Silver"
+    }
+   ],
+   "flex": [
+    {
+     "img": null,
+     "name": "Goggles",
+     "origin": "Stelle",
+     "size": "Small",
+     "buy_low": 2,
+     "tier": "Bronze"
+    },
+    {
+     "img": null,
+     "name": "Spotlight",
+     "origin": "Stelle",
+     "size": "Medium",
+     "buy_low": 16,
+     "tier": "Gold"
+    }
+   ],
+   "grade": "C",
+   "hero": "Stelle",
+   "name": "Stellar Swallowtail",
+   "online_by_day": 8,
+   "runs": 46,
+   "ten_win_rate": 0.283,
+   "merchant_fit": 0.1,
+   "merchant_note": "16 merchants sell Stellar Swallowtail (BazaarHub)",
+   "enchant_runs": null
+  },
+  {
+   "avg_wins": 6.23,
+   "best_enchant": null,
+   "core": [
+    {
+     "img": "https://cdn.bazaarhub.gg/cards/512/c984adcc-6a42-4b0b-a964-fd64fd2fdaa7.webp?v=1788626904",
+     "name": "Aerial Turret",
+     "origin": "Stelle",
+     "size": "Medium",
+     "buy_low": 4,
+     "tier": "Bronze",
+     "local_img": "cards/aerial-turret.webp"
+    }
+   ],
+   "flex": [],
+   "grade": "C",
+   "hero": "Stelle",
+   "name": "Aerial Turret",
+   "online_by_day": null,
+   "runs": 22,
+   "ten_win_rate": 0.27,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "enchant_runs": null
+  },
+  {
+   "avg_wins": 5.81,
+   "best_enchant": null,
+   "core": [
+    {
+     "img": "https://cdn.bazaarhub.gg/cards/512/971373e2-a513-4c66-b4b3-c03c86de70ce.webp?v=1788626904",
+     "name": "Ramming Balloon",
+     "origin": "Stelle",
+     "size": "Medium",
+     "buy_low": 8,
+     "tier": "Silver",
+     "local_img": "cards/ramming-balloon.webp"
+    }
+   ],
+   "flex": [],
+   "grade": "C",
+   "hero": "Stelle",
+   "name": "Ramming Balloon",
+   "online_by_day": null,
+   "runs": 26,
+   "ten_win_rate": 0.23,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "enchant_runs": null
+  },
+  {
+   "avg_wins": 4.63,
+   "best_enchant": null,
+   "core": [
+    {
+     "img": "https://cdn.bazaarhub.gg/cards/512/0f96e2e4-2bd8-4fcf-aaaf-e4e0ee5cb627.webp?v=1788626631",
+     "name": "Boosted Saucer",
+     "origin": "Stelle",
+     "size": "Large",
+     "buy_low": 12,
+     "local_img": "cards/boosted-saucer.webp"
+    }
+   ],
+   "flex": [],
+   "grade": "C",
+   "hero": "Stelle",
+   "name": "Boosted Saucer",
+   "online_by_day": null,
+   "runs": 30,
+   "ten_win_rate": 0.17,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "enchant_runs": null
+  },
+  {
+   "name": "Runic Claymore",
+   "hero": "Karnok",
+   "grade": "S",
+   "avg_wins": 8.32,
+   "ten_win_rate": 0.482,
+   "runs": 56,
+   "online_by_day": 8,
+   "core": [
+    {
+     "name": "Runic Claymore",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/94a184be-98f2-4a65-8334-e15deff2c082.webp?v=1788669169",
+     "local_img": "cards/runic-claymore.webp"
+    },
+    {
+     "name": "Flying Squirrel",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/826bc5e7-6342-4e8b-9143-9090d91453da.webp?v=1788669169",
+     "local_img": "cards/flying-squirrel.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Haste support: Beast Call / Leather Jacket (GameHandbooks). Flying Squirrel Heavy enchant 8.05 avg, 21 runs (support, not carry). Damage 300/600, CD 9/7 after 20.2/20.3 nerfs."
+  },
+  {
+   "name": "Lost Blade",
+   "hero": "Karnok",
+   "grade": "A",
+   "avg_wins": 7.65,
+   "ten_win_rate": 0.308,
+   "runs": 65,
+   "online_by_day": 9,
+   "core": [
+    {
+     "name": "Lost Blade",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/b2b2665e-6614-412b-8e49-dfa62fa5fe49.webp?v=1788669389",
+     "local_img": "cards/lost-blade.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Placement partners: Night Vision 100% of 12 boards, Hunter's Boots 80% of 15, Flying Squirrel left 71% of 28. Self-Slow core."
+  },
+  {
+   "name": "Dual Reaver",
+   "hero": "Karnok",
+   "grade": "A",
+   "avg_wins": 7.28,
+   "ten_win_rate": 0.381,
+   "runs": 97,
+   "online_by_day": 5,
+   "core": [
+    {
+     "name": "Dual Reaver",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/7cfac919-7fc0-475e-91f4-3e869ec1f870.webp?v=1788669169",
+     "local_img": "cards/dual-reaver.webp"
+    },
+    {
+     "name": "Flying Squirrel",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/826bc5e7-6342-4e8b-9143-9090d91453da.webp?v=1788669169",
+     "local_img": "cards/flying-squirrel.webp"
+    },
+    {
+     "name": "Rope",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/7f0520ce-77af-4a0b-b4cf-62295dbc6fa3.webp?v=1788668937"
+    },
+    {
+     "name": "Chains",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/7d718c5d-e50e-46dd-ada7-f3eb0f8a16b2.webp?v=1788669169",
+     "local_img": "cards/chains.webp"
+    }
+   ],
+   "flex": [
+    {
+     "name": "Beast Call",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/84f2a5ad-fc48-4763-bfc8-8919a9369f9c.webp?v=1788669169",
+     "local_img": "cards/beast-call.webp"
+    },
+    {
+     "name": "Hunting Hawk",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/0941d7dd-1264-42c5-b334-6cc5d694571b.webp?v=1788668937",
+     "local_img": "cards/hunting-hawk.webp"
+    },
+    {
+     "name": "Hunter's Journal",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/b8167003-4e4c-4405-8986-0efaaf77665f.webp?v=1788669389",
+     "local_img": "cards/hunters-journal.webp"
+    }
+   ],
+   "best_enchant": "Shielded on Dual Reaver (Shield = Damage, 7.32 avg wins, 25 runs)",
+   "enchant_runs": 25,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Most runs of any Karnok comp (97). Flying Squirrel left of Dual Reaver 88% of 65 boards."
+  },
+  {
+   "name": "Frog Hollow",
+   "hero": "Karnok",
+   "grade": "B",
+   "avg_wins": 7.52,
+   "ten_win_rate": 0.419,
+   "runs": 31,
+   "online_by_day": 5,
+   "core": [
+    {
+     "name": "Frog Hollow",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/0df9aa59-6b34-4968-94f0-98af5e22aa7a.webp?v=1788668937",
+     "local_img": "cards/frog-hollow.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "+2.15 avg wins since S19."
+  },
+  {
+   "name": "Trapvine",
+   "hero": "Karnok",
+   "grade": "B",
+   "avg_wins": 7.31,
+   "ten_win_rate": 0.35,
+   "runs": 26,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Trapvine",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/0f878177-bec7-4698-b834-0f37ef332488.webp?v=1788668937",
+     "local_img": "cards/trapvine.webp"
+    },
+    {
+     "name": "Toxic Sigil",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/4d1bdb16-40f8-4932-a56c-c2e89895e433.webp?v=1788669169",
+     "local_img": "cards/toxic-sigil.webp"
+    }
+   ],
+   "flex": [
+    {
+     "name": "Frog Hollow",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/0df9aa59-6b34-4968-94f0-98af5e22aa7a.webp?v=1788668937",
+     "local_img": "cards/frog-hollow.webp"
+    },
+    {
+     "name": "Fairies",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/dd1a8882-4326-4545-88c7-e063d789f4ad.webp?v=1788669389",
+     "local_img": "cards/fairies.webp"
+    },
+    {
+     "name": "Worry Wart",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/6c80dddf-31ea-4e2a-8d7a-78c5cf672597.webp?v=1788669169",
+     "local_img": "cards/worry-wart.webp"
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "PARTIAL: detail page redirected to comps index; numbers from comps list only. online_by_day unknown."
+  },
+  {
+   "name": "Tinderbox",
+   "hero": "Karnok",
+   "grade": "B",
+   "avg_wins": 7.38,
+   "ten_win_rate": 0.286,
+   "runs": 21,
+   "online_by_day": 1,
+   "core": [
+    {
+     "name": "Tinderbox",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/9dce3040-6929-4c98-b88f-ee5c953d5dec.webp?v=1788669169",
+     "local_img": "cards/tinderbox.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": null
+  },
+  {
+   "name": "Anaconda",
+   "hero": "Karnok",
+   "grade": "C",
+   "avg_wins": 6.93,
+   "ten_win_rate": 0.286,
+   "runs": 28,
+   "online_by_day": 8,
+   "core": [
+    {
+     "name": "Anaconda",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/c39c18f9-fe1b-4329-af69-ede09a5da58b.webp?v=1788669389",
+     "local_img": "cards/anaconda.webp"
+    },
+    {
+     "name": "Flying Squirrel",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/826bc5e7-6342-4e8b-9143-9090d91453da.webp?v=1788669169",
+     "local_img": "cards/flying-squirrel.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": null
+  },
+  {
+   "name": "Wild Bear",
+   "hero": "Karnok",
+   "grade": "C",
+   "avg_wins": 6.76,
+   "ten_win_rate": 0.379,
+   "runs": 29,
+   "online_by_day": 9,
+   "core": [
+    {
+     "name": "Wild Bear",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/9d2a2c9e-19b2-48e7-b891-53d570ed171e.webp?v=1788669169",
+     "local_img": "cards/wild-bear.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Guide flex candidate: Hydra Tree."
+  },
+  {
+   "name": "Outlands Terror",
+   "hero": "Karnok",
+   "grade": "C",
+   "avg_wins": 6.33,
+   "ten_win_rate": 0.243,
+   "runs": 70,
+   "online_by_day": 5,
+   "core": [
+    {
+     "name": "Outlands Terror",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/0660ace1-2d6a-4f7b-bfc2-05e8582d27b9.webp?v=1788668937",
+     "local_img": "cards/outlands-terror.webp"
+    },
+    {
+     "name": "Hunting Hawk",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/0941d7dd-1264-42c5-b334-6cc5d694571b.webp?v=1788668937",
+     "local_img": "cards/hunting-hawk.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": "Shielded on Outlands Terror (Shield = Damage, 6.73 avg wins, 11 runs)",
+   "enchant_runs": 11,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Below hero average (-0.30) despite 70 runs."
+  },
+  {
+   "name": "Boa Constrictor",
+   "hero": "Karnok",
+   "grade": "C",
+   "avg_wins": 6.41,
+   "ten_win_rate": 0.241,
+   "runs": 29,
+   "online_by_day": 5,
+   "core": [
+    {
+     "name": "Boa Constrictor",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/7a504eff-6d75-40fd-b048-70a6d69dd6d4.webp?v=1788669169",
+     "local_img": "cards/boa-constrictor.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": null
+  },
+  {
+   "name": "Shotgun",
+   "hero": "Karnok",
+   "grade": "C",
+   "avg_wins": 5.51,
+   "ten_win_rate": 0.162,
+   "runs": 37,
+   "online_by_day": 3,
+   "core": [
+    {
+     "name": "Shotgun",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/ad6b3e38-a81b-48a4-b445-679baa0f6b49.webp?v=1788669389",
+     "local_img": "cards/shotgun.webp"
+    },
+    {
+     "name": "Utility Belt",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/7434203a-9b5c-472e-8208-c1e17e5d7bb3.webp?v=1788669169",
+     "local_img": "cards/utility-belt.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Utility Belt origin unverified (possibly Common). Tent next to Shotgun 92% of 12 boards."
+  },
+  {
+   "name": "Waystones",
+   "hero": "Karnok",
+   "grade": "C",
+   "avg_wins": 5.57,
+   "ten_win_rate": 0.367,
+   "runs": 30,
+   "online_by_day": 2,
+   "core": [
+    {
+     "name": "Waystones",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/de82424c-91e7-41c1-8ed5-edb7408cfad3.webp?v=1788669389",
+     "local_img": "cards/waystones.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Nerfed 20.2 (CD 6/5/4/3). Below hero average (-1.06)."
+  },
+  {
+   "name": "Honey Badger",
+   "hero": "Karnok",
+   "grade": "C",
+   "avg_wins": 5.33,
+   "ten_win_rate": 0.238,
+   "runs": 21,
+   "online_by_day": 1,
+   "core": [
+    {
+     "name": "Honey Badger",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/b9a59fba-b266-478d-8bef-ae183e4f79d5.webp?v=1788669389",
+     "local_img": "cards/honey-badger.webp"
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Placement: Beast Tooth next to Honey Badger 90% of 10 boards."
+  },
+  {
+   "name": "Giant Sling",
+   "hero": "Karnok",
+   "avg_wins": 8.29,
+   "ten_win_rate": 0.647,
+   "runs": 17,
+   "core": [
+    {
+     "name": "Giant Sling",
+     "origin": "Karnok",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": "https://cdn.bazaarhub.gg/cards/512/d458042a-bbfa-4ac9-86cf-5a709ac814ae.webp?v=1788669389",
+     "local_img": "cards/giant-sling.webp"
+    }
+   ],
+   "flex": [],
+   "source": "BazaarHub /meta/karnok/giant-sling, Season 20 / Patch 20.3, fetched 2026-12-10 (17 runs, ±1.37 - small sample, no placement/flex/enchant data yet)",
+   "online_by_day": 4
+  },
+  {
+   "name": "Burn Scar",
+   "hero": "Karnok",
+   "avg_wins": 6.82,
+   "ten_win_rate": 0.32,
+   "runs": 28,
+   "core": [
+    {
+     "name": "Burn Scar",
+     "origin": "Karnok",
+     "size": "Medium",
+     "buy_low": null,
+     "tier": null,
+     "img": null,
+     "local_img": null
+    }
+   ],
+   "flex": [],
+   "source": "BazaarHub comps list, Season 20 / Patch 20.3, fetched 2026-12-10 (28 runs; no detail page, no card image URL yet - excluded from image shopping list)",
+   "online_by_day": null
+  },
+  {
+   "name": "Eternal Torch",
+   "hero": "Mak",
+   "grade": "A",
+   "avg_wins": 7.52,
+   "ten_win_rate": 0.45,
+   "runs": 163,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Eternal Torch",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Blank Slate",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Thurible",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Library",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Sunlight Vault",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Excavation Tools",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Overlap forcing trio with Life Conduit/Soul Ring: Blank Slate, Thurible, Library shared. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Burn",
+    "Relic"
+   ]
+  },
+  {
+   "name": "Life Conduit",
+   "hero": "Mak",
+   "grade": "S",
+   "avg_wins": 8.19,
+   "ten_win_rate": 0.39,
+   "runs": 26,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Life Conduit",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Blank Slate",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Thurible",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Tomb of the Ancients",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Library",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Overlap forcing trio: Blank Slate/Thurible/Library shared with Eternal Torch; Life Conduit is core in Soul Ring. Small sample. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Burn",
+    "Poison",
+    "Relic",
+    "Regen"
+   ]
+  },
+  {
+   "name": "Soul Ring",
+   "hero": "Mak",
+   "grade": "A",
+   "avg_wins": 7.54,
+   "ten_win_rate": 0.32,
+   "runs": 28,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Soul Ring",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Life Conduit",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Thurible",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Tomb of the Ancients",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Library",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Overlap forcing trio: Life Conduit core shared with Life Conduit comp; Thurible/Tomb/Library flex shared. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Poison",
+    "Relic"
+   ]
+  },
+  {
+   "name": "Bass",
+   "hero": "The Dragons",
+   "grade": "A",
+   "avg_wins": 7.81,
+   "ten_win_rate": 0.42,
+   "runs": 31,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Bass",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Tuba",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "ISO-Belle",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Cobweb Chibi",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Light Drone",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Jammer",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Star Projector",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Patch",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Overlap forcing trio: Tuba/Cobweb Chibi/ISO-Belle shared with Flame Skirt. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Instrument",
+    "Weapon",
+    "Slow",
+    "Tempo"
+   ]
+  },
+  {
+   "name": "Flame Skirt",
+   "hero": "The Dragons",
+   "grade": "B",
+   "avg_wins": 7.58,
+   "ten_win_rate": 0.32,
+   "runs": 31,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Flame Skirt",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Tuba",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Cobweb Chibi",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "ISO-Belle",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Backup Dancer",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Rin Chibi",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Overlap forcing trio: Tuba core and Cobweb Chibi/ISO-Belle flex shared with Bass. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Burn",
+    "Apparel",
+    "Slow",
+    "Haste"
+   ]
+  },
+  {
+   "name": "Pipe Organ",
+   "hero": "The Dragons",
+   "grade": "A",
+   "avg_wins": 7.74,
+   "ten_win_rate": 0.44,
+   "runs": 34,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Pipe Organ",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Keytar",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Ignitar",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Maracas",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Tambourine",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Mini Keyboard",
+     "origin": "The Dragons",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Highest-rate third Dragons comp; overlap is mainly Burn/Tempo flex, less than Bass/Flame Skirt pair. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Instrument",
+    "Burn",
+    "Tempo"
+   ]
+  },
+  {
+   "name": "Blank Slate",
+   "hero": "Mak",
+   "grade": "A",
+   "avg_wins": 7.35,
+   "ten_win_rate": 0.268,
+   "runs": 82,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Blank Slate",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Earrings",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Smelling Salts",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Sunlight Vault",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Library",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Flying Potion",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Relic fallback branch if Eternal Torch/Life Conduit/Soul Ring do not appear. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Burn",
+    "Poison",
+    "Relic"
+   ]
+  },
+  {
+   "name": "Magnus' Femur",
+   "hero": "Mak",
+   "grade": "A",
+   "avg_wins": 7.5,
+   "ten_win_rate": 0.325,
+   "runs": 40,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Magnus' Femur",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Sands of Time",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Smelling Salts",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Blank Slate",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Relic fallback branch; Blank Slate next to Sands of Time on 93% of 14 boards. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Relic",
+    "Weapon",
+    "Slow"
+   ]
+  },
+  {
+   "name": "Spiked Censer",
+   "hero": "Mak",
+   "grade": "B",
+   "avg_wins": 6.86,
+   "ten_win_rate": 0.27,
+   "runs": 63,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Spiked Censer",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Life Conduit",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Blank Slate",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Relic fallback branch sharing Life Conduit/Blank Slate. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Relic",
+    "Weapon"
+   ]
+  },
+  {
+   "name": "Sunlight Spear",
+   "hero": "Mak",
+   "grade": "C",
+   "avg_wins": 7.07,
+   "ten_win_rate": 0.3,
+   "runs": 30,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Sunlight Spear",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Life Conduit",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "Relic fallback branch sharing Life Conduit. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Burn",
+    "Relic"
+   ]
+  },
+  {
+   "name": "Wind Dragon",
+   "hero": "Mak",
+   "grade": "A",
+   "avg_wins": 7.85,
+   "ten_win_rate": 0.55,
+   "runs": 40,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Wind Dragon",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Flying Potion",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Basilisk Fang",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Floor Spike",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Scalpel",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "No-Blank-Slate Mak pivot. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Weapon",
+    "Flying",
+    "Haste",
+    "Crit"
+   ]
+  },
+  {
+   "name": "Runic Double Bow",
+   "hero": "Mak",
+   "grade": "A",
+   "avg_wins": 7.73,
+   "ten_win_rate": 0.455,
+   "runs": 22,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Runic Double Bow",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Scalpel",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Letter Opener",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Magic Carpet",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Basilisk Fang",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Runic Potion",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "No-Blank-Slate Mak pivot. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Weapon",
+    "Crit",
+    "Lifesteal",
+    "Relic"
+   ]
+  },
+  {
+   "name": "Magic Carpet",
+   "hero": "Mak",
+   "grade": "A",
+   "avg_wins": 7.19,
+   "ten_win_rate": 0.317,
+   "runs": 63,
+   "online_by_day": null,
+   "core": [
+    {
+     "name": "Magic Carpet",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "flex": [
+    {
+     "name": "Letter Opener",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Scalpel",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Orly",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Runic Double Bow",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    },
+    {
+     "name": "Basilisk Fang",
+     "origin": "Mak",
+     "size": null,
+     "buy_low": null,
+     "tier": null,
+     "img": null
+    }
+   ],
+   "best_enchant": null,
+   "enchant_runs": null,
+   "merchant_fit": 0.0,
+   "merchant_note": null,
+   "notes": "No-Blank-Slate Mak pivot. BazaarHub Season 20, checked 2026-12-16.",
+   "archetypes": [
+    "Weapon",
+    "Crit",
+    "Flying",
+    "Lifesteal"
+   ]
   }
+ ],
+ "patch": "Season 20 / Patch 20.3 (2026-12-01)",
+ "scoring": {
+  "formula": "score = avg_wins + popularity_bonus + owned_bonus - off_hero_penalty",
+  "note": "avg_wins and 10-win rate are from BazaarHub tracked runs. Do not invent shop-odds %. Use runs + origin as the feasibility proxy.",
+  "off_hero_penalty": "-1.2 per core item whose origin hero != your hero (and not Common), -0.6 per flex off-hero item. Off-hero items only appear via Partner Portal / specific merchants / events, so they are much harder to find. This is why popularity matters: a build with many off-hero pieces looks strong on paper but rarely completes.",
+  "owned_bonus": "+0.4 per core item already on board. You do not need to find it.",
+  "popularity_bonus": "+0.5 if runs>=30, +0.3 if runs>=20, else 0. More runs = more trustworthy, and popular builds are popular partly because their items are actually findable."
+ },
+ "source": "BazaarHub comps https://bazaarhub.gg/meta/comps?hero=stelle , crawled 2026-12-10. Beta, small samples.",
+ "scoring_v3": {
+  "formula": "v3 = v2 + space_fit + economy_fit + merchant_fit + enchant_fit",
+  "space_fit": "-0.2 per missing Large core item when the board already holds a Large item that must be sold to fit it (e.g. Boosted Saucer). Size unknown = 0, flagged as unknown, never assumed.",
+  "economy_fit": "-0.3 if sum of KNOWN lowest-tier buy prices of missing core items > gold + income*(online_day-day). Unknown prices are excluded and listed, never invented.",
+  "merchant_fit": "Cruise Ship +0.3 (all 3 core in Cobweb Slow pool), Stellar Swallowtail +0.1 (16 known merchants), else 0.",
+  "enchant_fit": "+0.2 if best enchant is known with >=10 runs (Cruise Ship Restorative, 12 runs, 8.33 avg wins), else 0."
+ },
+ "source_karnok": "BazaarHub comps https://bazaarhub.gg/meta/comps?hero=karnok and /meta/karnok/<slug>, fetched 2026-12-10. 13 comps, 20+ runs. Size/tier/buy_low UNKNOWN for all Karnok items (not stated in sources, not invented); merchant_fit 0.0 (no verified pool). Burn Scar / Wild Boar excluded: detail pages unavailable and no card image URL.",
+ "heroes": {
+  "Stelle": "Season 20 / Patch 20.3",
+  "Karnok": "Season 20 / Patch 20.3, added 2026-12-10",
+  "Mak": "Season 20 / Patch 20.3, added 2026-12-16 (overlap forcing trio)",
+  "The Dragons": "Season 20 / Patch 20.3, added 2026-12-16 (overlap forcing trio)"
+ }
 }

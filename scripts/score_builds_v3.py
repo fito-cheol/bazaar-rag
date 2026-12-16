@@ -59,7 +59,7 @@ def score_v3(comp, hero, owned, day, prestige, gold, income, stash=()):
         "score": round(total, 2), "v2_score": r["score"],
         "space": space, "missing_large": missing_large, "unknown_size": unknown_size,
         "economy": economy, "known_cost": known_cost, "unknown_cost": unknown_cost,
-        "available_gold": available, "merchant": merchant, "enchant": enchant,
+        "available_gold": available, "merchant": merchant, "enchant": enchant, "archetypes": comp.get("archetypes", []),
     })
     return r
 
@@ -98,7 +98,7 @@ def main():
         key=lambda r: (r["score"], r["shrunk_avg"], r["runs"]), reverse=True)
     print(f"Hero: {hero} | Day {day} | Prestige {prestige} | Gold {gold} (+{income}) | Owned: {', '.join(owned) or '(none)'} | Stash: {', '.join(stash) or '(not shown)'} | v3\n")
     for i, r in enumerate(ranked, 1):
-        print(f"{i}. {r['name']} — {r['score']}  (v2 {r['v2_score']}, shrunk {r['shrunk_avg']}, 10-win {r['ten_win_rate']*100:.0f}%, {r['runs']} runs)")
+        print(f"{i}. {r['name']} [{'/'.join(r.get('archetypes', []))}] — {r['score']}  (v2 {r['v2_score']}, shrunk {r['shrunk_avg']}, 10-win {r['ten_win_rate']*100:.0f}%, {r['runs']} runs)")
         print(f"   space {r['space']:+.1f} (missing Large {r['missing_large'] or 'none'}, size unknown {r['unknown_size'] or 'none'}) | economy {r['economy']:+.1f} (known cost {r['known_cost']}g vs available {r['available_gold']}g, price unknown {r['unknown_cost'] or 'none'}) | merchant +{r['merchant']} | enchant +{r['enchant']}")
     print("\nTop pick (v3):", ranked[0]["name"] if ranked else "none")
 

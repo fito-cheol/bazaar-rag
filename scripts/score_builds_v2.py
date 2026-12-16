@@ -36,7 +36,7 @@ import argparse, json
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
-HERO_BASELINE = {"Stelle": 5.37}
+HERO_BASELINE = {"Stelle": 5.37, "Karnok": 5.0, "Mak": 6.80, "The Dragons": 6.29}  # Karnok 5.0 is the v2 fallback (hero average not verified on BazaarHub, 2026-12-10); shrunk averages for Karnok use it until a verified hero baseline is added.
 ADJACENCY = [
     ({"Inertial Dampener", "Cruise Ship"}, 0.3),
     ({"Goggles", "Stellar Swallowtail"}, 0.3),
